@@ -1,0 +1,66 @@
+ScamSentinel Demo Instructions
+Use the phone's Demo Notifier app. The desktop control panel is not required.
+
+1. First-time setup
+Connect and unlock the phone. Enable USB debugging and accept the authorization prompt. Connect only one demo phone and close any Android emulators.
+Double-click "00_首次安裝手機工具" (Install phone apps) in this folder. It installs ScamSentinel and Demo Notifier while retaining existing app data.
+Allow Demo Notifier to send notifications.
+In ScamSentinel, tap "通知權限" (Notification access) and allow ScamSentinel to read notifications.
+Complete the user profile in ScamSentinel.
+
+2. Start each demo
+Connect the phone and keep the computer awake. Internet access on the computer is needed to use Gemini.
+Double-click "01_啟動Demo環境" (Start demo environment). Wait for "準備完成" (Ready).
+The launcher checks local models, starts the backend, and sets up the phone connection.
+If Gemini keys are not configured, the demo uses local Ollama. This is not a startup failure. Do not display API key files during the presentation.
+Run one assessment before the presentation to confirm that results are returned. Do not restart the service while an assessment is running.
+
+3. Phone workflow
+In ScamSentinel, open "個人資料" (Profile), save the desired profile, and tap "新對話" (New conversation).
+Switch to "Demo 通知產生器" (Demo Notifier) and choose a preset notification, or enter custom text.
+Return to ScamSentinel and tap "通知" (Notifications). Select the message from com.scamsentinel.demonotifier.
+Check the full text and tap "送審" (Assess). Notifications are not assessed automatically.
+Wait for the risk card. If the system asks for context, choose an option or type an answer.
+Tap "查看依據與步驟" (View evidence and steps) to show the explanation. You can also ask follow-up questions in the conversation.
+Use a new conversation for each case. Tap "歷史對話" (Conversation history) to revisit previous risk cards.
+
+4. Suggested comparison
+Use the same profile for all four runs: Demo Xiaolin, age 25–39, office worker, regular SMS/LINE user, no investment experience.
+Keep the model and other settings unchanged within each pair.
+
+A. Normal vs. suspicious parcel notification
+Send "正常包裹" (Normal parcel), assess it, then start a new conversation and send "可疑包裹" (Suspicious parcel).
+If asked about shopping activity, use the same context in both runs:
+"I recently placed an online order, but I have not checked this particular order on the original shopping platform."
+Compare the request to check the original platform with the request to pay a small fee urgently through an external link.
+
+B. Identical bank notification, different transaction context
+Use "銀行通知（兩組共用）" (Bank notification—same message for both runs) twice, in separate conversations. Keep the long-term profile unchanged.
+Context for the first run: "I just paid NT$680 from this account. The time and amount match my transaction."
+Context for the second run: "I did not make this NT$680 transaction or authorize anyone else to do so. I have not checked the bank's official app yet."
+These are details of the current situation, not permanent profile facts. The phone UI and demo messages are in Traditional Chinese; the Chinese guide includes ready-to-use answers.
+If no clarification question appears, explain the context in chat and request a reassessment. Only use a newly produced result as evidence that the extra context was considered.
+An unfamiliar transaction does not, by itself, mean that the notification is fraudulent. The comparison may change verification advice without changing the final risk level.
+
+5. Suggested introduction
+"This is a simulated notification. We manually select a message for assessment. The system evaluates the message threat and the user's context separately, then calculates a final risk level using a risk matrix. Users can provide more information or ask why a result was given."
+Scores are generated during the demo. Do not promise a particular score or a difference between the two runs. The scores are not probabilities of fraud.
+The notification genuinely comes from Demo Notifier, not a bank, delivery company, or LINE. This demonstration does not verify the identity of those real senders.
+The current retrieval cases are simulated. This workflow demo is not an accuracy evaluation.
+
+6. Troubleshooting
+Phone not found: check the USB connection, unlock the phone, accept debugging authorization, and keep only one device connected.
+No notification: allow notifications for Demo Notifier and notification access for ScamSentinel, then send the notification again.
+Connection error: keep the computer awake. After any running assessment finishes, rerun the environment launcher.
+Slow assessment: check the execution steps and avoid repeated submissions. Local inference can take longer than cloud inference.
+Work already running: wait before changing the profile or restarting the backend.
+Resending a Demo notification updates the existing inbox entry rather than creating an unlimited list of duplicate entries.
+
+7. Connection and shutdown
+USB is the recommended current setup. Previously paired wireless ADB also works; merely joining the same Wi-Fi is not sufficient.
+Notifications can be generated offline, but assessments still require a connection to this computer's backend.
+After the demo, you may close the phone apps. Closing the launcher window does not stop the background backend or Ollama. This folder does not include an automatic service shutdown action.
+
+This folder contains shortcuts for this computer only. They reference:
+C:\Users\labpc\Desktop\agent\scamsentinel
+Do not move or delete the original project. Copying this folder to another computer does not make the demo portable.

@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">ScamSentinel</string>
+    <string name="assistant_name">ScamSentinel</string>
+    <string name="greeting_intro">我是 ScamSentinel 行動安全助理。可協助審查簡訊風險，或回答與已送審內容相關的問題。</string>
+    <string name="ask_placeholder">詢問 ScamSentinel…</string>
+    <string name="onboarding_assistant_hint">請設定您的稱呼，助理固定為 ScamSentinel。年齡帶等風險檔案可稍後在設定中調整。</string>
+    <string name="profile_assistant_hint">助理名稱固定為 ScamSentinel，與您的稱呼分開。</string>
+    <string name="profile_persona_hint">常用管道用來比對通知來源。請填寫實際資料；不確定的項目可以留白。年齡與職業不會直接決定這則訊息的風險。</string>
+</resources>

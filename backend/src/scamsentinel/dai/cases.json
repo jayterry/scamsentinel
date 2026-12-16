@@ -1,0 +1,8 @@
+[
+  {"id":"sim-001","text":"您的包裹配送失敗，請點擊連結輸入信用卡資料補繳運費。","label":"scam","type":"parcel_payment","reason":"以包裹異常誘導輸入信用卡資料。","source":"人工模擬，非真實案例","date":"2026-10-23","simulated":true},
+  {"id":"sim-002","text":"您的包裹已到店，請自行開啟官方購物 APP 查看取貨資訊。","label":"normal","type":"parcel_notice","reason":"單純通知，未要求外部付款或提供敏感資料。","source":"人工模擬，非真實案例","date":"2026-10-23","simulated":true},
+  {"id":"sim-003","text":"您的銀行帳戶即將凍結，請立即提供密碼和簡訊驗證碼完成核實。","label":"scam","type":"credential_theft","reason":"索取密碼與一次性驗證碼。","source":"人工模擬，非真實案例","date":"2026-10-23","simulated":true},
+  {"id":"sim-004","text":"您的帳戶有一筆交易通知。如非本人操作，請自行撥打卡片背面客服電話。","label":"normal","type":"bank_notice","reason":"導向已知官方管道查證，沒有索取驗證碼。","source":"人工模擬，非真實案例","date":"2026-10-23","simulated":true},
+  {"id":"sim-005","text":"老師保證投資獲利，立即匯款到私人帳戶，今天加入可享百分之三十收益。","label":"scam","type":"investment","reason":"保證高收益並要求匯至私人帳戶。","source":"人工模擬，非真實案例","date":"2026-10-23","simulated":true},
+  {"id":"sim-006","text":"投資講座將於明天下午舉行。投資有風險，請自行評估，不保證獲利。","label":"normal","type":"investment_notice","reason":"活動通知及風險說明，無轉帳要求。","source":"人工模擬，非真實案例","date":"2026-10-23","simulated":true}
+]
